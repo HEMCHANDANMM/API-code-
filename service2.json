@@ -1,0 +1,8 @@
+{
+    "service":{
+        "name":"web2",
+        "tags":["node.js"],
+        "port":3002
+
+    }
+}

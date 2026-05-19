@@ -1,0 +1,8 @@
+{
+    "service":{
+        "name":"web1",
+        "tags":["node.js"],
+        "port":4001
+
+    }
+}
